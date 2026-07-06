@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sruthi Kintali — Senior Product & UX Designer focused on enterprise systems, research-led design, workflow optimization, and AI-assisted UX practice." />
+  <title>Sruthi Kintali — Senior Product & UX Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --primary:#ff4f00;
+      --primary-dark:#d84400;
+      --on-primary:#fffefb;
+      --ink:#201515;
+      --ink-soft:#2f2a26;
+      --body:#605d52;
+      --body-mid:#939084;
+      --mute:#c5c0b1;
+      --canvas:#fffefb;
+      --canvas-soft:#f8f4f0;
+      --line:#e7dfd5;
+      --radius:12px;
+      --shadow:0 22px 70px rgba(32,21,21,.09);
+      --container:1180px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+      color:var(--ink);
+      background:var(--canvas);
+      line-height:1.55;
+    }
+    a{color:inherit;text-decoration:none}
+    .container{width:min(var(--container),calc(100% - 40px));margin:0 auto}
+    .nav{
+      position:sticky;top:0;z-index:40;background:rgba(255,254,251,.92);
+      backdrop-filter:blur(18px);border-bottom:1px solid var(--line)
+    }
+    .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.03em}
+    .brand-mark{width:34px;height:34px;border-radius:10px;background:var(--primary);color:var(--on-primary);display:grid;place-items:center;font-weight:800}
+    .nav-links{display:flex;gap:22px;font-size:14px;color:var(--body);align-items:center}
+    .nav-links a:hover{color:var(--ink)}
+    .button{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:var(--radius);padding:13px 22px;font-weight:700;border:1px solid transparent;transition:.2s ease;white-space:nowrap}
+    .button.primary{background:var(--primary);color:var(--on-primary)}
+    .button.primary:hover{background:var(--primary-dark);transform:translateY(-1px)}
+    .button.secondary{background:var(--ink);color:var(--on-primary)}
+    .button.outline{border-color:var(--ink);background:var(--canvas);color:var(--ink)}
+    .hero{padding:78px 0 62px;position:relative;overflow:hidden}
+    .hero::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:rgba(255,79,0,.08);right:-180px;top:-180px;z-index:-1}
+    .hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:52px;align-items:center}
+    .eyebrow{font-size:13px;text-transform:uppercase;letter-spacing:.12em;font-weight:800;color:var(--primary);margin:0 0 16px}
+    h1{font-size:clamp(44px,6vw,76px);line-height:.95;letter-spacing:-.065em;margin:0 0 24px;font-weight:700;max-width:850px}
+    .hero-lead{font-size:clamp(18px,2vw,22px);line-height:1.45;color:var(--body);max-width:720px;margin:0 0 30px}
+    .hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin:32px 0 0}
+    .hero-card{background:var(--ink);color:var(--on-primary);border-radius:22px;padding:30px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+    .hero-card::after{content:"";position:absolute;width:180px;height:180px;border:1px solid rgba(255,254,251,.16);border-radius:42px;right:-60px;bottom:-70px;transform:rotate(18deg)}
+    .hero-card h2{font-size:28px;line-height:1.1;letter-spacing:-.04em;margin:0 0 20px;color:var(--on-primary)}
+    .signal-list{display:grid;gap:14px;margin:0;padding:0;list-style:none;position:relative;z-index:1}
+    .signal-list li{display:flex;gap:12px;align-items:flex-start;color:#efe9df}
+    .dot{width:10px;height:10px;border-radius:999px;background:var(--primary);margin-top:8px;flex:0 0 10px}
+    .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:44px}
+    .stat{background:var(--canvas-soft);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+    .stat strong{display:block;font-size:28px;letter-spacing:-.04em;line-height:1;color:var(--ink)}
+    .stat span{display:block;margin-top:8px;color:var(--body);font-size:14px}
+    section{padding:72px 0}
+    .section-head{display:flex;justify-content:space-between;gap:28px;align-items:end;margin-bottom:30px}
+    .section-head h2{font-size:clamp(34px,4vw,52px);line-height:1;letter-spacing:-.055em;margin:0;max-width:660px}
+    .section-head p{margin:0;color:var(--body);max-width:420px;font-size:17px}
+    .cream{background:var(--canvas-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .pill-row{display:flex;flex-wrap:wrap;gap:10px}
+    .pill{display:inline-flex;align-items:center;border-radius:999px;background:var(--canvas);border:1px solid var(--line);padding:8px 13px;font-size:14px;font-weight:600;color:var(--ink-soft)}
+    .skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:var(--canvas);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:0 8px 28px rgba(32,21,21,.04)}
+    .card.soft{background:var(--canvas-soft)}
+    .card.dark{background:var(--ink);color:var(--on-primary);border-color:var(--ink)}
+    .card h3{margin:0 0 10px;font-size:23px;line-height:1.15;letter-spacing:-.04em}
+    .card p{margin:0;color:var(--body)}
+    .card.dark p{color:#efe9df}
+    .work-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .case-card{position:relative;overflow:hidden;min-height:280px;display:flex;flex-direction:column;justify-content:space-between}
+    .case-card .tag{align-self:flex-start;background:rgba(255,79,0,.12);color:var(--primary);font-weight:800;border-radius:999px;padding:7px 11px;font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+    .case-card h3{font-size:31px;margin:22px 0 12px;letter-spacing:-.055em}
+    .case-card ul{margin:18px 0 0;padding-left:18px;color:var(--body)}
+    .case-card li{margin:7px 0}
+    .timeline{display:grid;gap:16px;position:relative}
+    .role{display:grid;grid-template-columns:220px 1fr;gap:24px;background:var(--canvas);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+    .role-meta{color:var(--body);font-size:14px}
+    .role-meta strong{display:block;color:var(--ink);font-size:18px;margin-bottom:4px}
+    .role h3{margin:0 0 10px;font-size:24px;letter-spacing:-.04em}
+    .role ul{margin:0;padding-left:18px;color:var(--body)}
+    .role li{margin:6px 0}
+    .quote-band{background:var(--ink);color:var(--on-primary);border-radius:24px;padding:48px;display:grid;grid-template-columns:1fr 320px;gap:36px;align-items:center;overflow:hidden;position:relative}
+    .quote-band::after{content:"";position:absolute;right:28px;top:28px;width:150px;height:150px;border:1px solid rgba(255,254,251,.12);border-radius:36px;transform:rotate(12deg)}
+    .quote-band h2{font-size:clamp(34px,4vw,52px);line-height:1;letter-spacing:-.06em;margin:0 0 18px;color:var(--on-primary)}
+    .quote-band p{color:#efe9df;margin:0;font-size:18px}
+    .contact-card{background:var(--canvas-soft);border-radius:var(--radius);padding:24px;position:relative;z-index:1}
+    .contact-card a{display:block;margin:10px 0;color:var(--ink);font-weight:700;word-break:break-word}
+    footer{padding:34px 0;background:var(--ink);color:var(--canvas-soft)}
+    footer .container{display:flex;justify-content:space-between;gap:20px;align-items:center;font-size:14px;color:#d9d1c6}
+    @media (max-width:900px){
+      .hero-grid,.quote-band{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.skill-grid,.work-grid{grid-template-columns:1fr}.role{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:14px}.nav-links{display:none}footer .container{display:block}.hero{padding-top:48px}
+    }
+    @media (max-width:560px){.container{width:min(100% - 28px,var(--container))}.stats{grid-template-columns:1fr}.hero-actions .button{width:100%}.quote-band{padding:30px}.card,.role{padding:20px}}
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="Sruthi Kintali profile home"><span class="brand-mark">SK</span><span>Sruthi Kintali</span></a>
+      <div class="nav-links" aria-label="Page navigation">
+        <a href="#expertise">Expertise</a>
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="top">
+    <header class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Senior Product & UX Designer · Greater Paris</p>
+          <h1>Designing clarity for complex enterprise systems.</h1>
+          <p class="hero-lead">I’m a research-led Product & UX Designer focused on backend platforms, operational workflows, and technically dense B2B tools. I turn fragmented legacy processes into intuitive, scalable experiences for internal teams, brands, sellers, and operators.</p>
+          <div class="pill-row" aria-label="Core skills">
+            <span class="pill">Enterprise UX</span>
+            <span class="pill">Workflow Design</span>
+            <span class="pill">UX Research</span>
+            <span class="pill">AI-Assisted Synthesis</span>
+            <span class="pill">Journey Mapping</span>
+          </div>
+          <div class="hero-actions">
+            <a class="button primary" href="mailto:sruthi.kintali@gmail.com">Contact me</a>
+            <a class="button outline" href="https://www.linkedin.com/in/sruthi-kintali" target="_blank" rel="noopener">View LinkedIn</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Profile focus areas">
+          <h2>Where I create impact</h2>
+          <ul class="signal-list">
+            <li><span class="dot"></span><span>Reduce cognitive load in workflow-heavy tools and backend systems.</span></li>
+            <li><span class="dot"></span><span>Translate user research into clear product direction and practical design decisions.</span></li>
+            <li><span class="dot"></span><span>Collaborate closely with product, engineering, operations, and business stakeholders.</span></li>
+            <li><span class="dot"></span><span>Use AI to accelerate synthesis and iteration while keeping decisions human-centered.</span></li>
+          </ul>
+        </aside>
+      </div>
+
+      <div class="container stats" aria-label="Career highlights">
+        <div class="stat"><strong>10+</strong><span>years across UX, product design, and research</span></div>
+        <div class="stat"><strong>4</strong><span>major enterprise domains: ecommerce, logistics, cloud, cybersecurity</span></div>
+        <div class="stat"><strong>B2B</strong><span>systems, platforms, and internal operational tools</span></div>
+        <div class="stat"><strong>AI</strong><span>used daily for synthesis, analysis, and faster design exploration</span></div>
+      </div>
+    </header>
+
+    <section id="expertise" class="cream">
+      <div class="container">
+        <div class="section-head">
+          <h2>Research depth with system-level product thinking.</h2>
+          <p>I work best where workflows are messy, stakeholders are many, and the product logic is hidden behind years of process complexity.</p>
+        </div>
+        <div class="skill-grid">
+          <article class="card">
+            <h3>Operational UX</h3>
+            <p>Designing practical tools for people working under time pressure — from ecommerce operations to warehouse anomaly handling.</p>
+          </article>
+          <article class="card dark">
+            <h3>Research-led decisions</h3>
+            <p>Planning interviews, mapping journeys, synthesizing insights, and converting ambiguity into decision-ready product direction.</p>
+          </article>
+          <article class="card">
+            <h3>Workflow modernization</h3>
+            <p>Simplifying legacy flows incrementally so teams can improve usability without breaking existing business operations.</p>
+          </article>
+          <article class="card">
+            <h3>Technical collaboration</h3>
+            <p>Using a computer science background to work closely with engineering teams in dense domains like cybersecurity and cloud platforms.</p>
+          </article>
+          <article class="card">
+            <h3>AI-assisted UX practice</h3>
+            <p>Using AI for research synthesis, recording analysis, faster design variation, and structured sense-making.</p>
+          </article>
+          <article class="card">
+            <h3>Stakeholder alignment</h3>
+            <p>Facilitating workshops and discussions that bring product, business, engineering, support, and operations teams around a shared problem frame.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="work">
+      <div class="container">
+        <div class="section-head">
+          <h2>Selected product design themes.</h2>
+          <p>Recent work is focused on backend platforms, sale operations, and logistics tools where better UX directly improves operational efficiency.</p>
+        </div>
+        <div class="work-grid">
+          <article class="card soft case-card">
+            <div>
+              <span class="tag">Veepee Brandsplace</span>
+              <h3>Backend platforms for brands, sellers, and internal teams</h3>
+              <p>Leading end-to-end design for complex tools used to manage ecommerce operations and seller workflows.</p>
+              <ul>
+                <li>Reduced ambiguity in fragmented internal processes.</li>
+                <li>Improved usability across multiple personas and operational contexts.</li>
+                <li>Modernized legacy workflows through incremental, realistic product changes.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="card case-card">
+            <div>
+              <span class="tag">Warehouse Operations</span>
+              <h3>Anomaly management for logistics teams</h3>
+              <p>Designing improvements for anomaly logging tools used by warehouse operators in Flash Sales logistics.</p>
+              <ul>
+                <li>Focused on reducing time-on-task and simplifying decision points.</li>
+                <li>Balanced needs of primary and secondary operational users.</li>
+                <li>Aligned UX improvements with real-world cost and efficiency goals.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="cream">
+      <div class="container">
+        <div class="section-head">
+          <h2>Experience across enterprise product ecosystems.</h2>
+          <p>From enterprise mobile apps to cloud platforms, cybersecurity research, and ecommerce operations.</p>
+        </div>
+        <div class="timeline">
+          <article class="role">
+            <div class="role-meta"><strong>Veepee</strong>Senior UX Designer<br>Jun 2022 — Present · Paris</div>
+            <div>
+              <h3>Brandsplace backend platforms & logistics tools</h3>
+              <ul>
+                <li>Lead design for backend systems used by internal teams and external brands/sellers.</li>
+                <li>Simplify complex workflows to reduce task time and improve usability across personas.</li>
+                <li>Partner with operations and product teams to connect design decisions with efficiency and business outcomes.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="role">
+            <div class="role-meta"><strong>RSA Security</strong>UX Researcher<br>Feb 2021 — Apr 2022 · Bengaluru</div>
+            <div>
+              <h3>Research strategy for NetWitness cybersecurity products</h3>
+              <ul>
+                <li>Led research strategies for the NetWitness on-premise product and the emerging NetWitness Cloud product.</li>
+                <li>Defined research questions, methods, and roadmaps with product, design, marketing, support, and engineering stakeholders.</li>
+                <li>Synthesized complex findings into clear, actionable insights for cross-functional decision-making.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="role">
+            <div class="role-meta"><strong>Hewlett Packard Enterprise</strong>Experience Designer<br>Feb 2019 — Jan 2021 · Bengaluru</div>
+            <div>
+              <h3>HPE GreenLake, RapidDR, and design thinking facilitation</h3>
+              <ul>
+                <li>Led UX from research to usability testing for GreenLake modules including CaaS and VMaaS.</li>
+                <li>Redesigned RapidDR, HPE’s disaster recovery orchestration tool, improving clarity and workflow efficiency.</li>
+                <li>Facilitated multi-disciplinary workshops and advised product managers on UX best practices.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="role">
+            <div class="role-meta"><strong>IBM</strong>UX Designer<br>Jul 2015 — Jan 2019 · Bengaluru</div>
+            <div>
+              <h3>Apple–IBM MobileFirst enterprise applications</h3>
+              <ul>
+                <li>Designed enterprise iOS applications across research, requirements, ideation, wireframes, visual design, and UI testing.</li>
+                <li>Collaborated with clients and cross-functional agile teams to translate business needs into intuitive mobile workflows.</li>
+                <li>Worked within Apple Human Interface Guidelines to deliver consistent client-facing experiences.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container quote-band">
+        <div>
+          <p class="eyebrow">Open to meaningful product conversations</p>
+          <h2>Let’s simplify the systems people rely on every day.</h2>
+          <p>I’m interested in senior product design opportunities involving enterprise systems, SaaS platforms, operational tooling, research strategy, and AI-enabled UX practice.</p>
+        </div>
+        <aside class="contact-card" aria-label="Contact details">
+          <strong>Contact</strong>
+          <a href="mailto:sruthi.kintali@gmail.com">sruthi.kintali@gmail.com</a>
+          <a href="https://www.linkedin.com/in/sruthi-kintali" target="_blank" rel="noopener">linkedin.com/in/sruthi-kintali</a>
+          <div class="hero-actions" style="margin-top:18px">
+            <a class="button primary" href="mailto:sruthi.kintali@gmail.com">Start a conversation</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <span>© 2026 Sruthi Kintali</span>
+      <span>Senior Product & UX Designer · Enterprise Systems · Research-Led & AI-Driven</span>
+    </div>
+  </footer>
+</body>
+</html>
